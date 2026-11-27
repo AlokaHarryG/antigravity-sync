@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime / user-specific files (never commit!)
+config.json
+local_projects.json
+path_map.json
+last_sync.json
+device_id
+ui.log
+cache/
+backups/
+staged/
